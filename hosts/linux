@@ -5,7 +5,7 @@
 [linux:vars]
 
 ansible_user = ubuntu
-ansible_password = "YOUR_ANSIBLE_PASSWORD"
+ansible_password = YOUR_ANSIBLE_PASSWORD
 #ansible_port = 5986
 #ansible_connection = winrm
 #ansible_winrm_server_cert_validation = ignore
